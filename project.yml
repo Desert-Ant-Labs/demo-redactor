@@ -16,7 +16,7 @@ packages:
     from: 2.10.0
   DesertAntCore:
     url: https://github.com/Desert-Ant-Labs/desert-ant-core.git
-    from: 6.0.0
+    from: 7.0.3
   DesertAntSwift:
     url: https://github.com/Desert-Ant-Labs/desert-ant-swift.git
     from: 2.1.3
@@ -47,8 +47,8 @@ targets:
       properties:
         CFBundleDisplayName: Redactor
         NSHumanReadableCopyright: © 2026 Desert Ant Labs B.V. Redactor is MIT licensed. The models are under the Desert Ant Labs Source-Available License.
-        CFBundleShortVersionString: "1.0.8"
-        CFBundleVersion: "9"
+        CFBundleShortVersionString: "1.0.9"
+        CFBundleVersion: "10"
         LSMinimumSystemVersion: "26.0"
         LSApplicationCategoryType: public.app-category.utilities
         # A menu bar app: no Dock icon, and it never takes focus from the app
